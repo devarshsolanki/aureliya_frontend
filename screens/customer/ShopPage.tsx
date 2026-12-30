@@ -22,7 +22,7 @@ export function ShopPage({ ctx, home = false }) {
     pageSize,
   } = useCatalog(ctx, home);
   const filters = (
-    <div className={home ? "flex gap-2 flex-wrap" : "stack"}>
+    <div className={home ? "flex gap-2 flex-wrap" : "stack category-filters"}>
       {[
         { id: "", name: home ? "All" : "All Categories" },
         ...store.categories,

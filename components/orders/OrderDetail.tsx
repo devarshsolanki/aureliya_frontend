@@ -6,7 +6,7 @@ import { OrderStatus } from "./OrderStatus";
 import { OrderTracking } from "./OrderTracking";
 function Items({ items }) {
   return (
-    <ul className="divide-y divide-outline-variant">
+    <ul className="order-items divide-y divide-outline-variant">
       {items.map((item) => (
         <li key={item.id} className="flex gap-3 sm:gap-5 py-4 items-center">
           {item.image ? (

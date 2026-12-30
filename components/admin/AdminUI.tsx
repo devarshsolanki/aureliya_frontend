@@ -1,3 +1,4 @@
+import { Children, cloneElement } from "react";
 import { imageSrc } from "../../utils/format";
 export function Icon({ name }) {
   return (
@@ -68,7 +69,16 @@ export function Table({ headers, children }) {
             ))}
           </tr>
         </thead>
-        <tbody>{children}</tbody>
+        <tbody>
+          {/* Keep each mobile card's labels in sync with the column headings. */}
+          {Children.map(children, (row) =>
+            cloneElement(row, {
+              children: Children.map(row.props.children, (cell, index) =>
+                cloneElement(cell, { "data-label": headers[index] }),
+              ),
+            }),
+          )}
+        </tbody>
       </table>
     </div>
   );

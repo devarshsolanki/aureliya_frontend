@@ -8,8 +8,8 @@ export function CartDrawer({ ctx, checkout }) {
       <div
         className={
           checkout
-            ? "flex gap-3 items-center"
-            : "box flex items-center gap-4 !space-y-0 flex-wrap"
+            ? "summary-line flex gap-3 items-center"
+            : "cart-line box flex items-center gap-4 !space-y-0 flex-wrap"
         }
         key={id}
       >

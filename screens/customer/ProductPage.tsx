@@ -90,7 +90,7 @@ export function ProductPage({ ctx, product }) {
               ))}
             </select>
           )}
-          <div className="row">
+          <div className="row product-actions">
             <div className="outlineBtn">
               <button onClick={() => setQuantity(Math.max(1, qty - 1))}>
                 −

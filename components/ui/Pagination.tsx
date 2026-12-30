@@ -1,6 +1,6 @@
 export function Pagination({ home, pageSize, total, page, setPage }) {
   return (
-    <div className="flex justify-center items-center gap-3 mt-7">
+    <div className="pagination flex justify-center items-center gap-3 mt-7">
       {home ? (
         <>
           {total > pageSize && (
